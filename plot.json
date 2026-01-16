@@ -1,0 +1,514 @@
+{
+ "geoms": {
+ "geom1_point_plot1": {
+ "geom": "point",
+"classed": "geom1_point_plot1",
+"aes": {
+ "x": "avg_weekly_work",
+"y": "age",
+"colour": "building",
+"clickSelects": "building",
+"showSelected1": "building" 
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"showSelected": "building",
+"clickSelects": "building",
+"help_showSelected": "building",
+"help_clickSelects": "building" 
+},
+"types": {
+ "colour": "rgb",
+"x": "numeric",
+"y": "numeric",
+"clickSelects": "linetype",
+"showSelected1": "linetype",
+"PANEL": "integer",
+"fill": "rgb",
+"group": "character" 
+},
+"chunk_order": [],
+"nest_order": [
+ "showSelected1" 
+],
+"subset_order": [
+ "showSelected1" 
+],
+"chunks": 1,
+"total": 1 
+},
+"geom2_tallrect_plot1": {
+ "geom": "tallrect",
+"classed": "geom2_tallrect_plot1",
+"aes": {
+ "key": "key",
+"xmin": "min",
+"xmax": "max",
+"clickSelects.variable": "var",
+"clickSelects.value": "click.val",
+"showSelected.variable": "var",
+"showSelected.value": "show.val" 
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"alpha":      0.5,
+"colour": "transparent",
+"fill": "#0000FF",
+"showSelected": "show.val",
+"clickSelects": "click.val",
+"help_showSelected": "avg_weekly_work",
+"help_clickSelects": "avg_weekly_work" 
+},
+"types": {
+ "xmin": "numeric",
+"xmax": "numeric",
+"key": "character",
+"clickSelects.variable": "character",
+"clickSelects.value": "integer",
+"showSelected.variable": "character",
+"showSelected.value": "integer",
+"PANEL": "integer",
+"group": "character" 
+},
+"chunk_order": [],
+"nest_order": [
+ "showSelected.variable",
+"showSelected.value" 
+],
+"subset_order": [
+ "showSelected.variable" 
+],
+"chunks": 1,
+"total": 1 
+},
+"geom3_point_plot2": {
+ "geom": "point",
+"classed": "geom3_point_plot2",
+"aes": {
+ "x": "salary",
+"y": "phd_year",
+"colour": "building",
+"showSelected1": "avg_weekly_work",
+"showSelected2": "building" 
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"showSelected": [ "avg_weekly_work", "building" ],
+"help_showSelected": [ "avg_weekly_work", "building" ] 
+},
+"types": {
+ "colour": "rgb",
+"x": "numeric",
+"y": "integer",
+"showSelected1": "integer",
+"showSelected2": "linetype",
+"PANEL": "integer",
+"fill": "rgb",
+"group": "character" 
+},
+"chunk_order": [],
+"nest_order": [
+ "showSelected1",
+"showSelected2" 
+],
+"subset_order": [
+ "showSelected1",
+"showSelected2" 
+],
+"chunks": 1,
+"total": 1 
+} 
+},
+"selectors": {
+ "building": {
+ "type": "multiple",
+"legend": true,
+"is.variable.value": false,
+"clickSelects": true,
+"showSelected": true,
+"selected": [ "C", "E" ],
+"levels": [ "C", "E" ],
+"update": [
+ "geom1_point_plot1",
+"geom3_point_plot2" 
+] 
+},
+"avg_weekly_work": {
+ "is.variable.value": false,
+"type": "single",
+"clickSelects": true,
+"showSelected": true,
+"selected": "34",
+"levels": [ "34", "35", "36", "37", "38", "39", "40", "41", "42", "43", "44", "45", "50" ],
+"update": [
+ "geom2_tallrect_plot1",
+"geom3_point_plot2" 
+] 
+} 
+},
+"plots": {
+ "plot1": {
+ "panel_margin_lines":     0.27,
+"legend": {
+ "building": {
+ "guide": "legend",
+"geoms": "point",
+"title": "building",
+"class": "building",
+"selector": "building",
+"is_discrete": true,
+"legend_type": "colour",
+"text_size": "9.6pt",
+"title_size": "12pt",
+"entries": [
+ {
+ "pointcolour": "#F8766D",
+"pointshape":       19,
+"pointsize":      1.5,
+"pointstroke":      0.5,
+"label": "C" 
+},
+{
+ "pointcolour": "#00BFC4",
+"pointshape":       19,
+"pointsize":      1.5,
+"pointstroke":      0.5,
+"label": "E" 
+} 
+] 
+} 
+},
+"strips": {
+ "top": [
+ "" 
+],
+"right": [
+ "" 
+],
+"n": {
+ "top":        0,
+"right":        0 
+} 
+},
+"layout": {
+ "PANEL": [ 1 ],
+"ROW": [ 1 ],
+"COL": [ 1 ],
+"SCALE_X": [ 1 ],
+"SCALE_Y": [ 1 ],
+"AXIS_X": [ true ],
+"AXIS_Y": [ true ],
+"coord_fixed": [ false ],
+"width_proportion": [        1 ],
+"height_proportion": [        1 ] 
+},
+"panel_background": {
+ "fill": "#FFFFFF",
+"colour": "transparent",
+"size":      0.5,
+"linetype":        1 
+},
+"panel_border": {
+ "fill": "transparent",
+"colour": "#7F7F7F",
+"size":      0.5,
+"linetype":        1 
+},
+"grid_major": {
+ "colour": "#E5E5E5",
+"size":      0.2,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+       35,
+      40,
+      45,
+      50 
+] 
+],
+"y": [
+ [
+     22.5,
+      25,
+    27.5,
+      30,
+    32.5 
+] 
+] 
+} 
+},
+"grid_minor": {
+ "colour": "#FAFAFA",
+"size":      0.5,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+       35,
+    37.5,
+      40,
+    42.5,
+      45,
+    47.5,
+      50,
+    52.5 
+] 
+],
+"y": [
+ [
+    21.25,
+    22.5,
+   23.75,
+      25,
+   26.25,
+    27.5,
+   28.75,
+      30,
+   31.25,
+    32.5 
+] 
+] 
+} 
+},
+"axis1": {
+ "x": [
+       35,
+      40,
+      45,
+      50 
+],
+"xlab": [
+ "35",
+"40",
+"45",
+"50" 
+],
+"xrange": [    32.55,    53.45 ],
+"xline": false,
+"xticks": true,
+"y": [
+     22.5,
+      25,
+    27.5,
+      30,
+    32.5 
+],
+"ylab": [
+ "22.5",
+"25.0",
+"27.5",
+"30.0",
+"32.5" 
+],
+"yrange": [    20.45,    32.55 ],
+"yline": false,
+"yticks": true 
+},
+"xtitle": "avg_weekly_work",
+"strip_text_xsize": "12pt",
+"xsize": "12pt",
+"xangle":        0,
+"xanchor": "middle",
+"ytitle": "age",
+"strip_text_ysize": "12pt",
+"ysize": "12pt",
+"yangle":        0,
+"yanchor": "end",
+"xlabs": [
+ "35",
+"40",
+"45",
+"50" 
+],
+"ylabs": [
+ "22.5",
+"25.0",
+"27.5",
+"30.0",
+"32.5" 
+],
+"title_size": "14.4pt",
+"options": {
+ "width":      400,
+"height":      400 
+},
+"geoms": [
+ "geom1_point_plot1",
+"geom2_tallrect_plot1" 
+] 
+},
+"plot2": {
+ "panel_margin_lines":     0.27,
+"legend": {
+ "building": {
+ "guide": "legend",
+"geoms": "point",
+"title": "building",
+"class": "building",
+"selector": "building",
+"is_discrete": true,
+"legend_type": "colour",
+"text_size": "9.6pt",
+"title_size": "12pt",
+"entries": [
+ {
+ "pointcolour": "#F8766D",
+"pointshape":       19,
+"pointsize":      1.5,
+"pointstroke":      0.5,
+"label": "C" 
+},
+{
+ "pointcolour": "#00BFC4",
+"pointshape":       19,
+"pointsize":      1.5,
+"pointstroke":      0.5,
+"label": "E" 
+} 
+] 
+} 
+},
+"strips": {
+ "top": [
+ "" 
+],
+"right": [
+ "" 
+],
+"n": {
+ "top":        0,
+"right":        0 
+} 
+},
+"layout": {
+ "PANEL": [ 1 ],
+"ROW": [ 1 ],
+"COL": [ 1 ],
+"SCALE_X": [ 1 ],
+"SCALE_Y": [ 1 ],
+"AXIS_X": [ true ],
+"AXIS_Y": [ true ],
+"coord_fixed": [ false ],
+"width_proportion": [        1 ],
+"height_proportion": [        1 ] 
+},
+"panel_background": {
+ "fill": "#FFFFFF",
+"colour": "transparent",
+"size":      0.5,
+"linetype":        1 
+},
+"panel_border": {
+ "fill": "transparent",
+"colour": "#7F7F7F",
+"size":      0.5,
+"linetype":        1 
+},
+"grid_major": {
+ "colour": "#E5E5E5",
+"size":      0.2,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+     2000,
+    3000,
+    4000 
+] 
+],
+"y": [
+ [
+ 1,
+2,
+3 
+] 
+] 
+} 
+},
+"grid_minor": {
+ "colour": "#FAFAFA",
+"size":      0.5,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+     2000,
+    2500,
+    3000,
+    3500,
+    4000,
+    4500 
+] 
+],
+"y": [
+ [] 
+] 
+} 
+},
+"axis1": {
+ "x": [
+     2000,
+    3000,
+    4000 
+],
+"xlab": [
+ "2000",
+"3000",
+"4000" 
+],
+"xrange": [     1860,     4940 ],
+"xline": false,
+"xticks": true,
+"y": [
+ 1,
+2,
+3 
+],
+"ylab": [
+ "1",
+"2",
+"3" 
+],
+"yrange": [      0.4,      3.6 ],
+"yline": false,
+"yticks": true 
+},
+"xtitle": "salary",
+"strip_text_xsize": "12pt",
+"xsize": "12pt",
+"xangle":        0,
+"xanchor": "middle",
+"ytitle": "phd_year",
+"strip_text_ysize": "12pt",
+"ysize": "12pt",
+"yangle":        0,
+"yanchor": "end",
+"xlabs": [
+ "2000",
+"3000",
+"4000" 
+],
+"ylabs": [
+ "1",
+"2",
+"3" 
+],
+"title_size": "14.4pt",
+"options": {
+ "width":      400,
+"height":      400 
+},
+"geoms": [
+ "geom3_point_plot2" 
+] 
+} 
+} 
+}
